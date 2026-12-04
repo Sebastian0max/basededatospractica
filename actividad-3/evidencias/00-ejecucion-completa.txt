@@ -1,0 +1,470 @@
+Fecha: 2026-12-04 19:20:00
+Motor: MariaDB 11.8 (compatible MySQL 8.0+)
+Comando: mariadb < actividad-3.sql
+Resultado: rc=0, sin errores
+
+--- SALIDA COMPLETA ---
++-------------+----------------------+--------------------------+-------------------+
+| continentes | paises_y_territorios | departamentos_provincias | ciudades_cargadas |
++-------------+----------------------+--------------------------+-------------------+
+|           6 |                  249 |                       82 |                48 |
++-------------+----------------------+--------------------------+-------------------+
++------------------------+------------------------------------------------------------+----------+------------+
+| ciudad                 | departamento                                               | pais     | continente |
++------------------------+------------------------------------------------------------+----------+------------+
+| Leticia                | Amazonas                                                   | Colombia | América    |
+| Apartadó               | Antioquia                                                  | Colombia | América    |
+| Bello                  | Antioquia                                                  | Colombia | América    |
+| Envigado               | Antioquia                                                  | Colombia | América    |
+| Medellín               | Antioquia                                                  | Colombia | América    |
+| Arauca                 | Arauca                                                     | Colombia | América    |
+| San Andrés             | Archipiélago de San Andrés, Providencia y Santa Catalina   | Colombia | América    |
+| Barranquilla           | Atlántico                                                  | Colombia | América    |
+| Soledad                | Atlántico                                                  | Colombia | América    |
+| Bogotá, D.C.           | Bogotá, D.C.                                               | Colombia | América    |
+| Cartagena de Indias    | Bolívar                                                    | Colombia | América    |
+| Magangué               | Bolívar                                                    | Colombia | América    |
+| Duitama                | Boyacá                                                     | Colombia | América    |
+| Sogamoso               | Boyacá                                                     | Colombia | América    |
+| Tunja                  | Boyacá                                                     | Colombia | América    |
+| Manizales              | Caldas                                                     | Colombia | América    |
+| Florencia              | Caquetá                                                    | Colombia | América    |
+| Yopal                  | Casanare                                                   | Colombia | América    |
+| Popayán                | Cauca                                                      | Colombia | América    |
+| Valledupar             | Cesar                                                      | Colombia | América    |
+| Quibdó                 | Chocó                                                      | Colombia | América    |
+| Montería               | Córdoba                                                    | Colombia | América    |
+| Chía                   | Cundinamarca                                               | Colombia | América    |
+| Soacha                 | Cundinamarca                                               | Colombia | América    |
+| Inírida                | Guainía                                                    | Colombia | América    |
+| San José del Guaviare  | Guaviare                                                   | Colombia | América    |
+| Neiva                  | Huila                                                      | Colombia | América    |
+| Riohacha               | La Guajira                                                 | Colombia | América    |
+| Santa Marta            | Magdalena                                                  | Colombia | América    |
+| Villavicencio          | Meta                                                       | Colombia | América    |
++------------------------+------------------------------------------------------------+----------+------------+
++-----------+-----------------+--------------+
+| id_ciudad | codigo_divipola | ciudad       |
++-----------+-----------------+--------------+
+|        36 | 76001           | Cali         |
+|        37 | 76109           | Buenaventura |
+|        38 | 76520           | Palmira      |
+|        39 | 76834           | Tuluá        |
++-----------+-----------------+--------------+
++-------------------------+----------+----------+---------+----------+
+| division_administrativa | pais_1   | codigo_1 | pais_2  | codigo_2 |
++-------------------------+----------+----------+---------+----------+
+| Amazonas                | Colombia | CO-AMA   | Perú    | PE-AMA   |
+| Bolívar                 | Colombia | CO-BOL   | Ecuador | EC-B     |
++-------------------------+----------+----------+---------+----------+
++-------------------------------------------+------------------------------------------------------------+--------------------------+------------------------+
+| pais                                      | division                                                   | tipo                     | ciudad                 |
++-------------------------------------------+------------------------------------------------------------+--------------------------+------------------------+
+| Afganistán                                | NULL                                                       | NULL                     | NULL                   |
+| Albania                                   | NULL                                                       | NULL                     | NULL                   |
+| Alemania                                  | NULL                                                       | NULL                     | NULL                   |
+| Andorra                                   | NULL                                                       | NULL                     | NULL                   |
+| Angola                                    | NULL                                                       | NULL                     | NULL                   |
+| Anguila                                   | NULL                                                       | NULL                     | NULL                   |
+| Antártida                                 | NULL                                                       | NULL                     | NULL                   |
+| Antigua y Barbuda                         | NULL                                                       | NULL                     | NULL                   |
+| Arabia Saudí                              | NULL                                                       | NULL                     | NULL                   |
+| Argelia                                   | NULL                                                       | NULL                     | NULL                   |
+| Argentina                                 | NULL                                                       | NULL                     | NULL                   |
+| Armenia                                   | NULL                                                       | NULL                     | NULL                   |
+| Aruba                                     | NULL                                                       | NULL                     | NULL                   |
+| Australia                                 | NULL                                                       | NULL                     | NULL                   |
+| Austria                                   | NULL                                                       | NULL                     | NULL                   |
+| Azerbaiyán                                | NULL                                                       | NULL                     | NULL                   |
+| Bahamas                                   | NULL                                                       | NULL                     | NULL                   |
+| Bangladés                                 | NULL                                                       | NULL                     | NULL                   |
+| Barbados                                  | NULL                                                       | NULL                     | NULL                   |
+| Baréin                                    | NULL                                                       | NULL                     | NULL                   |
+| Bélgica                                   | NULL                                                       | NULL                     | NULL                   |
+| Belice                                    | NULL                                                       | NULL                     | NULL                   |
+| Benín                                     | NULL                                                       | NULL                     | NULL                   |
+| Bermudas                                  | NULL                                                       | NULL                     | NULL                   |
+| Bielorrusia                               | NULL                                                       | NULL                     | NULL                   |
+| Bolivia                                   | NULL                                                       | NULL                     | NULL                   |
+| Bosnia y Herzegovina                      | NULL                                                       | NULL                     | NULL                   |
+| Botsuana                                  | NULL                                                       | NULL                     | NULL                   |
+| Brasil                                    | NULL                                                       | NULL                     | NULL                   |
+| Brunéi                                    | NULL                                                       | NULL                     | NULL                   |
+| Bulgaria                                  | NULL                                                       | NULL                     | NULL                   |
+| Burkina Faso                              | NULL                                                       | NULL                     | NULL                   |
+| Burundi                                   | NULL                                                       | NULL                     | NULL                   |
+| Bután                                     | NULL                                                       | NULL                     | NULL                   |
+| Cabo Verde                                | NULL                                                       | NULL                     | NULL                   |
+| Camboya                                   | NULL                                                       | NULL                     | NULL                   |
+| Camerún                                   | NULL                                                       | NULL                     | NULL                   |
+| Canadá                                    | NULL                                                       | NULL                     | NULL                   |
+| Caribe neerlandés                         | NULL                                                       | NULL                     | NULL                   |
+| Catar                                     | NULL                                                       | NULL                     | NULL                   |
+| Chad                                      | NULL                                                       | NULL                     | NULL                   |
+| Chequia                                   | NULL                                                       | NULL                     | NULL                   |
+| Chile                                     | NULL                                                       | NULL                     | NULL                   |
+| China                                     | NULL                                                       | NULL                     | NULL                   |
+| Chipre                                    | NULL                                                       | NULL                     | NULL                   |
+| Ciudad del Vaticano                       | NULL                                                       | NULL                     | NULL                   |
+| Colombia                                  | Amazonas                                                   | Departamento             | Leticia                |
+| Colombia                                  | Antioquia                                                  | Departamento             | Apartadó               |
+| Colombia                                  | Antioquia                                                  | Departamento             | Bello                  |
+| Colombia                                  | Antioquia                                                  | Departamento             | Envigado               |
+| Colombia                                  | Antioquia                                                  | Departamento             | Medellín               |
+| Colombia                                  | Arauca                                                     | Departamento             | Arauca                 |
+| Colombia                                  | Archipiélago de San Andrés, Providencia y Santa Catalina   | Departamento             | San Andrés             |
+| Colombia                                  | Atlántico                                                  | Departamento             | Barranquilla           |
+| Colombia                                  | Atlántico                                                  | Departamento             | Soledad                |
+| Colombia                                  | Bogotá, D.C.                                               | Distrito Capital         | Bogotá, D.C.           |
+| Colombia                                  | Bolívar                                                    | Departamento             | Cartagena de Indias    |
+| Colombia                                  | Bolívar                                                    | Departamento             | Magangué               |
+| Colombia                                  | Boyacá                                                     | Departamento             | Duitama                |
+| Colombia                                  | Boyacá                                                     | Departamento             | Sogamoso               |
+| Colombia                                  | Boyacá                                                     | Departamento             | Tunja                  |
+| Colombia                                  | Caldas                                                     | Departamento             | Manizales              |
+| Colombia                                  | Caquetá                                                    | Departamento             | Florencia              |
+| Colombia                                  | Casanare                                                   | Departamento             | Yopal                  |
+| Colombia                                  | Cauca                                                      | Departamento             | Popayán                |
+| Colombia                                  | Cesar                                                      | Departamento             | Valledupar             |
+| Colombia                                  | Chocó                                                      | Departamento             | Quibdó                 |
+| Colombia                                  | Córdoba                                                    | Departamento             | Montería               |
+| Colombia                                  | Cundinamarca                                               | Departamento             | Chía                   |
+| Colombia                                  | Cundinamarca                                               | Departamento             | Soacha                 |
+| Colombia                                  | Guainía                                                    | Departamento             | Inírida                |
+| Colombia                                  | Guaviare                                                   | Departamento             | San José del Guaviare  |
+| Colombia                                  | Huila                                                      | Departamento             | Neiva                  |
+| Colombia                                  | La Guajira                                                 | Departamento             | Riohacha               |
+| Colombia                                  | Magdalena                                                  | Departamento             | Santa Marta            |
+| Colombia                                  | Meta                                                       | Departamento             | Villavicencio          |
+| Colombia                                  | Nariño                                                     | Departamento             | Ipiales                |
+| Colombia                                  | Nariño                                                     | Departamento             | Pasto                  |
+| Colombia                                  | Norte de Santander                                         | Departamento             | Cúcuta                 |
+| Colombia                                  | Putumayo                                                   | Departamento             | Mocoa                  |
+| Colombia                                  | Quindío                                                    | Departamento             | Armenia                |
+| Colombia                                  | Risaralda                                                  | Departamento             | Dosquebradas           |
+| Colombia                                  | Risaralda                                                  | Departamento             | Pereira                |
+| Colombia                                  | Santander                                                  | Departamento             | Barrancabermeja        |
+| Colombia                                  | Santander                                                  | Departamento             | Bucaramanga            |
+| Colombia                                  | Santander                                                  | Departamento             | Floridablanca          |
+| Colombia                                  | Sucre                                                      | Departamento             | Sincelejo              |
+| Colombia                                  | Tolima                                                     | Departamento             | Ibagué                 |
+| Colombia                                  | Valle del Cauca                                            | Departamento             | Buenaventura           |
+| Colombia                                  | Valle del Cauca                                            | Departamento             | Cali                   |
+| Colombia                                  | Valle del Cauca                                            | Departamento             | Palmira                |
+| Colombia                                  | Valle del Cauca                                            | Departamento             | Tuluá                  |
+| Colombia                                  | Vaupés                                                     | Departamento             | Mitú                   |
+| Colombia                                  | Vichada                                                    | Departamento             | Puerto Carreño         |
+| Comoras                                   | NULL                                                       | NULL                     | NULL                   |
+| Congo                                     | NULL                                                       | NULL                     | NULL                   |
+| Corea del Norte                           | NULL                                                       | NULL                     | NULL                   |
+| Corea del Sur                             | NULL                                                       | NULL                     | NULL                   |
+| Costa Rica                                | NULL                                                       | NULL                     | NULL                   |
+| Côte d’Ivoire                             | NULL                                                       | NULL                     | NULL                   |
+| Croacia                                   | NULL                                                       | NULL                     | NULL                   |
+| Cuba                                      | NULL                                                       | NULL                     | NULL                   |
+| Curazao                                   | NULL                                                       | NULL                     | NULL                   |
+| Dinamarca                                 | NULL                                                       | NULL                     | NULL                   |
+| Dominica                                  | NULL                                                       | NULL                     | NULL                   |
+| Ecuador                                   | Azuay                                                      | Provincia                | NULL                   |
+| Ecuador                                   | Bolívar                                                    | Provincia                | NULL                   |
+| Ecuador                                   | Cañar                                                      | Provincia                | NULL                   |
+| Ecuador                                   | Carchi                                                     | Provincia                | NULL                   |
+| Ecuador                                   | Chimborazo                                                 | Provincia                | NULL                   |
+| Ecuador                                   | Cotopaxi                                                   | Provincia                | NULL                   |
+| Ecuador                                   | El Oro                                                     | Provincia                | NULL                   |
+| Ecuador                                   | Esmeraldas                                                 | Provincia                | NULL                   |
+| Ecuador                                   | Galápagos                                                  | Provincia                | NULL                   |
+| Ecuador                                   | Guayas                                                     | Provincia                | NULL                   |
+| Ecuador                                   | Imbabura                                                   | Provincia                | NULL                   |
+| Ecuador                                   | Loja                                                       | Provincia                | NULL                   |
+| Ecuador                                   | Los Ríos                                                   | Provincia                | NULL                   |
+| Ecuador                                   | Manabí                                                     | Provincia                | NULL                   |
+| Ecuador                                   | Morona Santiago                                            | Provincia                | NULL                   |
+| Ecuador                                   | Napo                                                       | Provincia                | NULL                   |
+| Ecuador                                   | Orellana                                                   | Provincia                | NULL                   |
+| Ecuador                                   | Pastaza                                                    | Provincia                | NULL                   |
+| Ecuador                                   | Pichincha                                                  | Provincia                | NULL                   |
+| Ecuador                                   | Santa Elena                                                | Provincia                | NULL                   |
+| Ecuador                                   | Santo Domingo de los Tsáchilas                             | Provincia                | NULL                   |
+| Ecuador                                   | Sucumbíos                                                  | Provincia                | NULL                   |
+| Ecuador                                   | Tungurahua                                                 | Provincia                | NULL                   |
+| Ecuador                                   | Zamora Chinchipe                                           | Provincia                | NULL                   |
+| Egipto                                    | NULL                                                       | NULL                     | NULL                   |
+| El Salvador                               | NULL                                                       | NULL                     | NULL                   |
+| Emiratos Árabes Unidos                    | NULL                                                       | NULL                     | NULL                   |
+| Eritrea                                   | NULL                                                       | NULL                     | NULL                   |
+| Eslovaquia                                | NULL                                                       | NULL                     | NULL                   |
+| Eslovenia                                 | NULL                                                       | NULL                     | NULL                   |
+| España                                    | NULL                                                       | NULL                     | NULL                   |
+| Estados Unidos                            | NULL                                                       | NULL                     | NULL                   |
+| Estonia                                   | NULL                                                       | NULL                     | NULL                   |
+| Esuatini                                  | NULL                                                       | NULL                     | NULL                   |
+| Etiopía                                   | NULL                                                       | NULL                     | NULL                   |
+| Filipinas                                 | NULL                                                       | NULL                     | NULL                   |
+| Finlandia                                 | NULL                                                       | NULL                     | NULL                   |
+| Fiyi                                      | NULL                                                       | NULL                     | NULL                   |
+| Francia                                   | NULL                                                       | NULL                     | NULL                   |
+| Gabón                                     | NULL                                                       | NULL                     | NULL                   |
+| Gambia                                    | NULL                                                       | NULL                     | NULL                   |
+| Georgia                                   | NULL                                                       | NULL                     | NULL                   |
+| Ghana                                     | NULL                                                       | NULL                     | NULL                   |
+| Gibraltar                                 | NULL                                                       | NULL                     | NULL                   |
+| Granada                                   | NULL                                                       | NULL                     | NULL                   |
+| Grecia                                    | NULL                                                       | NULL                     | NULL                   |
+| Groenlandia                               | NULL                                                       | NULL                     | NULL                   |
+| Guadalupe                                 | NULL                                                       | NULL                     | NULL                   |
+| Guam                                      | NULL                                                       | NULL                     | NULL                   |
+| Guatemala                                 | NULL                                                       | NULL                     | NULL                   |
+| Guayana Francesa                          | NULL                                                       | NULL                     | NULL                   |
+| Guernesey                                 | NULL                                                       | NULL                     | NULL                   |
+| Guinea                                    | NULL                                                       | NULL                     | NULL                   |
+| Guinea Ecuatorial                         | NULL                                                       | NULL                     | NULL                   |
+| Guinea-Bisáu                              | NULL                                                       | NULL                     | NULL                   |
+| Guyana                                    | NULL                                                       | NULL                     | NULL                   |
+| Haití                                     | NULL                                                       | NULL                     | NULL                   |
+| Honduras                                  | NULL                                                       | NULL                     | NULL                   |
+| Hungría                                   | NULL                                                       | NULL                     | NULL                   |
+| India                                     | NULL                                                       | NULL                     | NULL                   |
+| Indonesia                                 | NULL                                                       | NULL                     | NULL                   |
+| Irak                                      | NULL                                                       | NULL                     | NULL                   |
+| Irán                                      | NULL                                                       | NULL                     | NULL                   |
+| Irlanda                                   | NULL                                                       | NULL                     | NULL                   |
+| Isla Bouvet                               | NULL                                                       | NULL                     | NULL                   |
+| Isla de Man                               | NULL                                                       | NULL                     | NULL                   |
+| Isla de Navidad                           | NULL                                                       | NULL                     | NULL                   |
+| Isla Norfolk                              | NULL                                                       | NULL                     | NULL                   |
+| Islandia                                  | NULL                                                       | NULL                     | NULL                   |
+| Islas Aland                               | NULL                                                       | NULL                     | NULL                   |
+| Islas Caimán                              | NULL                                                       | NULL                     | NULL                   |
+| Islas Cocos                               | NULL                                                       | NULL                     | NULL                   |
+| Islas Cook                                | NULL                                                       | NULL                     | NULL                   |
+| Islas Feroe                               | NULL                                                       | NULL                     | NULL                   |
+| Islas Georgia del Sur y Sandwich del Sur  | NULL                                                       | NULL                     | NULL                   |
+| Islas Heard y McDonald                    | NULL                                                       | NULL                     | NULL                   |
+| Islas Malvinas                            | NULL                                                       | NULL                     | NULL                   |
+| Islas Marianas del Norte                  | NULL                                                       | NULL                     | NULL                   |
+| Islas Marshall                            | NULL                                                       | NULL                     | NULL                   |
+| Islas menores alejadas de EE. UU.         | NULL                                                       | NULL                     | NULL                   |
+| Islas Pitcairn                            | NULL                                                       | NULL                     | NULL                   |
+| Islas Salomón                             | NULL                                                       | NULL                     | NULL                   |
+| Islas Turcas y Caicos                     | NULL                                                       | NULL                     | NULL                   |
+| Islas Vírgenes Británicas                 | NULL                                                       | NULL                     | NULL                   |
+| Islas Vírgenes de EE. UU.                 | NULL                                                       | NULL                     | NULL                   |
+| Israel                                    | NULL                                                       | NULL                     | NULL                   |
+| Italia                                    | NULL                                                       | NULL                     | NULL                   |
+| Jamaica                                   | NULL                                                       | NULL                     | NULL                   |
+| Japón                                     | NULL                                                       | NULL                     | NULL                   |
+| Jersey                                    | NULL                                                       | NULL                     | NULL                   |
+| Jordania                                  | NULL                                                       | NULL                     | NULL                   |
+| Kazajistán                                | NULL                                                       | NULL                     | NULL                   |
+| Kenia                                     | NULL                                                       | NULL                     | NULL                   |
+| Kirguistán                                | NULL                                                       | NULL                     | NULL                   |
+| Kiribati                                  | NULL                                                       | NULL                     | NULL                   |
+| Kuwait                                    | NULL                                                       | NULL                     | NULL                   |
+| Laos                                      | NULL                                                       | NULL                     | NULL                   |
+| Lesoto                                    | NULL                                                       | NULL                     | NULL                   |
+| Letonia                                   | NULL                                                       | NULL                     | NULL                   |
+| Líbano                                    | NULL                                                       | NULL                     | NULL                   |
+| Liberia                                   | NULL                                                       | NULL                     | NULL                   |
+| Libia                                     | NULL                                                       | NULL                     | NULL                   |
+| Liechtenstein                             | NULL                                                       | NULL                     | NULL                   |
+| Lituania                                  | NULL                                                       | NULL                     | NULL                   |
+| Luxemburgo                                | NULL                                                       | NULL                     | NULL                   |
+| Macedonia del Norte                       | NULL                                                       | NULL                     | NULL                   |
+| Madagascar                                | NULL                                                       | NULL                     | NULL                   |
+| Malasia                                   | NULL                                                       | NULL                     | NULL                   |
+| Malaui                                    | NULL                                                       | NULL                     | NULL                   |
+| Maldivas                                  | NULL                                                       | NULL                     | NULL                   |
+| Mali                                      | NULL                                                       | NULL                     | NULL                   |
+| Malta                                     | NULL                                                       | NULL                     | NULL                   |
+| Marruecos                                 | NULL                                                       | NULL                     | NULL                   |
+| Martinica                                 | NULL                                                       | NULL                     | NULL                   |
+| Mauricio                                  | NULL                                                       | NULL                     | NULL                   |
+| Mauritania                                | NULL                                                       | NULL                     | NULL                   |
+| Mayotte                                   | NULL                                                       | NULL                     | NULL                   |
+| México                                    | NULL                                                       | NULL                     | NULL                   |
+| Micronesia                                | NULL                                                       | NULL                     | NULL                   |
+| Moldavia                                  | NULL                                                       | NULL                     | NULL                   |
+| Mónaco                                    | NULL                                                       | NULL                     | NULL                   |
+| Mongolia                                  | NULL                                                       | NULL                     | NULL                   |
+| Montenegro                                | NULL                                                       | NULL                     | NULL                   |
+| Montserrat                                | NULL                                                       | NULL                     | NULL                   |
+| Mozambique                                | NULL                                                       | NULL                     | NULL                   |
+| Myanmar (Birmania)                        | NULL                                                       | NULL                     | NULL                   |
+| Namibia                                   | NULL                                                       | NULL                     | NULL                   |
+| Nauru                                     | NULL                                                       | NULL                     | NULL                   |
+| Nepal                                     | NULL                                                       | NULL                     | NULL                   |
+| Nicaragua                                 | NULL                                                       | NULL                     | NULL                   |
+| Níger                                     | NULL                                                       | NULL                     | NULL                   |
+| Nigeria                                   | NULL                                                       | NULL                     | NULL                   |
+| Niue                                      | NULL                                                       | NULL                     | NULL                   |
+| Noruega                                   | NULL                                                       | NULL                     | NULL                   |
+| Nueva Caledonia                           | NULL                                                       | NULL                     | NULL                   |
+| Nueva Zelanda                             | NULL                                                       | NULL                     | NULL                   |
+| Omán                                      | NULL                                                       | NULL                     | NULL                   |
+| Países Bajos                              | NULL                                                       | NULL                     | NULL                   |
+| Pakistán                                  | NULL                                                       | NULL                     | NULL                   |
+| Palaos                                    | NULL                                                       | NULL                     | NULL                   |
+| Panamá                                    | NULL                                                       | NULL                     | NULL                   |
+| Papúa Nueva Guinea                        | NULL                                                       | NULL                     | NULL                   |
+| Paraguay                                  | NULL                                                       | NULL                     | NULL                   |
+| Perú                                      | Amazonas                                                   | Departamento             | NULL                   |
+| Perú                                      | Áncash                                                     | Departamento             | NULL                   |
+| Perú                                      | Apurímac                                                   | Departamento             | NULL                   |
+| Perú                                      | Arequipa                                                   | Departamento             | NULL                   |
+| Perú                                      | Ayacucho                                                   | Departamento             | NULL                   |
+| Perú                                      | Cajamarca                                                  | Departamento             | NULL                   |
+| Perú                                      | Callao                                                     | Provincia Constitucional | NULL                   |
+| Perú                                      | Cusco                                                      | Departamento             | NULL                   |
+| Perú                                      | Huancavelica                                               | Departamento             | NULL                   |
+| Perú                                      | Huánuco                                                    | Departamento             | NULL                   |
+| Perú                                      | Ica                                                        | Departamento             | NULL                   |
+| Perú                                      | Junín                                                      | Departamento             | NULL                   |
+| Perú                                      | La Libertad                                                | Departamento             | NULL                   |
+| Perú                                      | Lambayeque                                                 | Departamento             | NULL                   |
+| Perú                                      | Lima                                                       | Departamento             | NULL                   |
+| Perú                                      | Loreto                                                     | Departamento             | NULL                   |
+| Perú                                      | Madre de Dios                                              | Departamento             | NULL                   |
+| Perú                                      | Moquegua                                                   | Departamento             | NULL                   |
+| Perú                                      | Pasco                                                      | Departamento             | NULL                   |
+| Perú                                      | Piura                                                      | Departamento             | NULL                   |
+| Perú                                      | Puno                                                       | Departamento             | NULL                   |
+| Perú                                      | San Martín                                                 | Departamento             | NULL                   |
+| Perú                                      | Tacna                                                      | Departamento             | NULL                   |
+| Perú                                      | Tumbes                                                     | Departamento             | NULL                   |
+| Perú                                      | Ucayali                                                    | Departamento             | NULL                   |
+| Polinesia Francesa                        | NULL                                                       | NULL                     | NULL                   |
+| Polonia                                   | NULL                                                       | NULL                     | NULL                   |
+| Portugal                                  | NULL                                                       | NULL                     | NULL                   |
+| Puerto Rico                               | NULL                                                       | NULL                     | NULL                   |
+| RAE de Hong Kong (China)                  | NULL                                                       | NULL                     | NULL                   |
+| RAE de Macao (China)                      | NULL                                                       | NULL                     | NULL                   |
+| Reino Unido                               | NULL                                                       | NULL                     | NULL                   |
+| República Centroafricana                  | NULL                                                       | NULL                     | NULL                   |
+| República Democrática del Congo           | NULL                                                       | NULL                     | NULL                   |
+| República Dominicana                      | NULL                                                       | NULL                     | NULL                   |
+| Reunión                                   | NULL                                                       | NULL                     | NULL                   |
+| Ruanda                                    | NULL                                                       | NULL                     | NULL                   |
+| Rumanía                                   | NULL                                                       | NULL                     | NULL                   |
+| Rusia                                     | NULL                                                       | NULL                     | NULL                   |
+| Sáhara Occidental                         | NULL                                                       | NULL                     | NULL                   |
+| Samoa                                     | NULL                                                       | NULL                     | NULL                   |
+| Samoa Americana                           | NULL                                                       | NULL                     | NULL                   |
+| San Bartolomé                             | NULL                                                       | NULL                     | NULL                   |
+| San Cristóbal y Nieves                    | NULL                                                       | NULL                     | NULL                   |
+| San Marino                                | NULL                                                       | NULL                     | NULL                   |
+| San Martín                                | NULL                                                       | NULL                     | NULL                   |
+| San Pedro y Miquelón                      | NULL                                                       | NULL                     | NULL                   |
+| San Vicente y las Granadinas              | NULL                                                       | NULL                     | NULL                   |
+| Santa Elena                               | NULL                                                       | NULL                     | NULL                   |
+| Santa Lucía                               | NULL                                                       | NULL                     | NULL                   |
+| Santo Tomé y Príncipe                     | NULL                                                       | NULL                     | NULL                   |
+| Senegal                                   | NULL                                                       | NULL                     | NULL                   |
+| Serbia                                    | NULL                                                       | NULL                     | NULL                   |
+| Seychelles                                | NULL                                                       | NULL                     | NULL                   |
+| Sierra Leona                              | NULL                                                       | NULL                     | NULL                   |
+| Singapur                                  | NULL                                                       | NULL                     | NULL                   |
+| Sint Maarten                              | NULL                                                       | NULL                     | NULL                   |
+| Siria                                     | NULL                                                       | NULL                     | NULL                   |
+| Somalia                                   | NULL                                                       | NULL                     | NULL                   |
+| Sri Lanka                                 | NULL                                                       | NULL                     | NULL                   |
+| Sudáfrica                                 | NULL                                                       | NULL                     | NULL                   |
+| Sudán                                     | NULL                                                       | NULL                     | NULL                   |
+| Sudán del Sur                             | NULL                                                       | NULL                     | NULL                   |
+| Suecia                                    | NULL                                                       | NULL                     | NULL                   |
+| Suiza                                     | NULL                                                       | NULL                     | NULL                   |
+| Surinam                                   | NULL                                                       | NULL                     | NULL                   |
+| Svalbard y Jan Mayen                      | NULL                                                       | NULL                     | NULL                   |
+| Tailandia                                 | NULL                                                       | NULL                     | NULL                   |
+| Taiwán                                    | NULL                                                       | NULL                     | NULL                   |
+| Tanzania                                  | NULL                                                       | NULL                     | NULL                   |
+| Tayikistán                                | NULL                                                       | NULL                     | NULL                   |
+| Territorio Británico del Océano Índico    | NULL                                                       | NULL                     | NULL                   |
+| Territorios Australes Franceses           | NULL                                                       | NULL                     | NULL                   |
+| Territorios Palestinos                    | NULL                                                       | NULL                     | NULL                   |
+| Timor-Leste                               | NULL                                                       | NULL                     | NULL                   |
+| Togo                                      | NULL                                                       | NULL                     | NULL                   |
+| Tokelau                                   | NULL                                                       | NULL                     | NULL                   |
+| Tonga                                     | NULL                                                       | NULL                     | NULL                   |
+| Trinidad y Tobago                         | NULL                                                       | NULL                     | NULL                   |
+| Túnez                                     | NULL                                                       | NULL                     | NULL                   |
+| Turkmenistán                              | NULL                                                       | NULL                     | NULL                   |
+| Turquía                                   | NULL                                                       | NULL                     | NULL                   |
+| Tuvalu                                    | NULL                                                       | NULL                     | NULL                   |
+| Ucrania                                   | NULL                                                       | NULL                     | NULL                   |
+| Uganda                                    | NULL                                                       | NULL                     | NULL                   |
+| Uruguay                                   | NULL                                                       | NULL                     | NULL                   |
+| Uzbekistán                                | NULL                                                       | NULL                     | NULL                   |
+| Vanuatu                                   | NULL                                                       | NULL                     | NULL                   |
+| Venezuela                                 | NULL                                                       | NULL                     | NULL                   |
+| Vietnam                                   | NULL                                                       | NULL                     | NULL                   |
+| Wallis y Futuna                           | NULL                                                       | NULL                     | NULL                   |
+| Yemen                                     | NULL                                                       | NULL                     | NULL                   |
+| Yibuti                                    | NULL                                                       | NULL                     | NULL                   |
+| Zambia                                    | NULL                                                       | NULL                     | NULL                   |
+| Zimbabue                                  | NULL                                                       | NULL                     | NULL                   |
++-------------------------------------------+------------------------------------------------------------+--------------------------+------------------------+
++------------+-------+
+| continente | total |
++------------+-------+
+| África     |    58 |
+| América    |    55 |
+| Antártida  |     5 |
+| Asia       |    53 |
+| Europa     |    52 |
+| Oceanía    |    26 |
++------------+-------+
++-------------------+
+| con_observaciones |
++-------------------+
+|                 0 |
++-------------------+
++--------------+----------------+
+| nombre       | superficie_km2 |
++--------------+----------------+
+| Villa Ensayo |          25.00 |
++--------------+----------------+
++------------------------------------------------------------+----------------+---------------+------------+
+| departamento                                               | total_ciudades | con_poblacion | porcentaje |
++------------------------------------------------------------+----------------+---------------+------------+
+| Córdoba                                                    |              1 |             0 |       0.00 |
+| Casanare                                                   |              1 |             0 |       0.00 |
+| Vichada                                                    |              1 |             0 |       0.00 |
+| Magdalena                                                  |              1 |             0 |       0.00 |
+| Guaviare                                                   |              1 |             0 |       0.00 |
+| Caldas                                                     |              1 |             0 |       0.00 |
+| Sucre                                                      |              1 |             0 |       0.00 |
+| Huila                                                      |              1 |             0 |       0.00 |
+| Amazonas                                                   |              1 |             0 |       0.00 |
+| Bolívar                                                    |              2 |             0 |       0.00 |
+| Risaralda                                                  |              2 |             0 |       0.00 |
+| Cundinamarca                                               |              2 |             0 |       0.00 |
+| Putumayo                                                   |              1 |             0 |       0.00 |
+| Atlántico                                                  |              2 |             0 |       0.00 |
+| Norte de Santander                                         |              1 |             0 |       0.00 |
+| Cesar                                                      |              1 |             0 |       0.00 |
+| Arauca                                                     |              1 |             0 |       0.00 |
+| Meta                                                       |              1 |             0 |       0.00 |
+| Vaupés                                                     |              1 |             0 |       0.00 |
+| Caquetá                                                    |              1 |             0 |       0.00 |
+| Tolima                                                     |              1 |             0 |       0.00 |
+| La Guajira                                                 |              1 |             0 |       0.00 |
+| Guainía                                                    |              1 |             0 |       0.00 |
+| Boyacá                                                     |              3 |             0 |       0.00 |
+| Santander                                                  |              3 |             0 |       0.00 |
+| Archipiélago de San Andrés, Providencia y Santa Catalina   |              1 |             0 |       0.00 |
+| Bogotá, D.C.                                               |              1 |             0 |       0.00 |
+| Quindío                                                    |              1 |             0 |       0.00 |
++------------------------------------------------------------+----------------+---------------+------------+
++-------------+
+| quedan_zona |
++-------------+
+|           0 |
++-------------+
++---------------------+
+| divisiones_colombia |
++---------------------+
+|                  33 |
++---------------------+
+
+--- ERRORES ---
