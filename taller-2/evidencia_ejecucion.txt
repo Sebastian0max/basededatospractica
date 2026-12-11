@@ -1,0 +1,28 @@
+EVIDENCIA DE EJECUCION - Taller 2 (script.sql)
+Motor: MariaDB 11.8.8 (compatible MySQL) - ejecutado localmente
+Fecha: 2026-12-11 12:13:58
+
+=== script.sql ===
+-- Taller 2 - Bases de Datos 2026-2 (ProfeLucio/BD-2026-2 :: Taller2/script.sql)
+-- Estudiante: Sebastian Ramirez Ramos
+CREATE DATABASE mareaAlta;
+USE mareaAlta;
+
+CREATE TABLE usuario (
+    id INTEGER PRIMARY KEY,
+    nombre VARCHAR(20)
+);
+
+=== Ejecucion del script (sin errores si no aparece mensaje) ===
+OK: script ejecutado sin errores (rc=0)
+
+=== SHOW DATABASES (extracto) ===
+Database (marea%)
+mareaAlta
+=== USE mareaAlta; SHOW TABLES; ===
+Tables_in_mareaAlta
+usuario
+=== DESC usuario; ===
+Field	Type	Null	Key	Default	Extra
+id	int(11)	NO	PRI	NULL	
+nombre	varchar(20)	YES		NULL	
